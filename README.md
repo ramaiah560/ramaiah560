@@ -4,7 +4,7 @@
 ### **AI & Generative AI Engineer | LLM Orchestration, Agentic Systems & Cloud Backend**
 
 <p align="center">
-  <a href="mailto:mekalaramaiah560@gmail.com"><img src="https://img.shields.io/badge/Email-mekalaramaiah560%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:mekalaramaiah232@gmail.com"><img src="https://img.shields.io/badge/Email-mekalaramaiah560%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/ramaiah560"><img src="https://img.shields.io/badge/GitHub-ramaiah560-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
